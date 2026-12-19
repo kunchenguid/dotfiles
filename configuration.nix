@@ -38,7 +38,6 @@
     brews = [
       "herdr"
       "awscli"
-      "mysql"
       "pv"
       "gh"
     ];
